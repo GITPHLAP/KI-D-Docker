@@ -65,15 +65,3 @@ http:
             showDetails: true
             theme: hacker-terminal
             refreshFrequency: 5s
-    grocy-sablier:
-      plugin:
-        sablier:
-          sablierUrl: http://sablier:10000
-          group: grocy
-          sessionDuration: 40m
-          ignoreUserAgent: curl
-          dynamic:
-            displayName: Grocy
-            showDetails: true
-            theme: hacker-terminal
-            refreshFrequency: 5s
